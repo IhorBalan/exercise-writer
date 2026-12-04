@@ -17,7 +17,7 @@ export const FORM_CUES: Record<string, readonly (readonly string[])[]> = {
     ["Feet wide, one hand under your chest, the other behind your back.", "Lower until your chest is a fist's height from the floor, without twisting.", "Press up slowly; your hips and shoulders stay level."],
   ],
   squats: [
-    ["Lie on your back and roll up onto your shoulders, hands supporting your lower back.", "Bend your knees toward your forehead, then straighten them back up.", "Move slowly; keep your weight on your shoulders, not your neck."],
+    ["Stand in front of a sturdy box or chair, feet shoulder-width, arms forward.", "Sit back and down until you lightly touch the box, without dropping onto it.", "Stand back up through your heels with your chest up."],
     ["Hands on a knee-height support in front, legs straight, hips high like an upside-down V.", "Bend your knees and hips until your hamstrings meet your calves, using your arms a little.", "Push up mostly with your legs."],
     ["Hold a sturdy object in front of you, feet shoulder-width.", "Squat all the way down, using your hands only as much as needed.", "Drive up through your heels with your back upright."],
     ["Stand with feet shoulder-width, arms forward for balance.", "Bend to about a 90° knee angle (thighs near parallel).", "Stand back up without bouncing; knees follow your toes."],
