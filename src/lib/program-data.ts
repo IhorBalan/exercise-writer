@@ -48,7 +48,7 @@ export const PROGRAM: readonly MovementData[] = [
     slug: "squats",
     name: "Squats",
     steps: [
-      s("Shoulderstand Squats", [1, 10], [2, 25], [3, 50]),
+      s("Box Squats", [1, 10], [2, 25], [3, 50]),
       s("Jackknife Squats", [1, 10], [2, 20], [3, 40]),
       s("Supported Squats", [1, 10], [2, 15], [3, 30]),
       s("Half Squats", [1, 8], [2, 35], [2, 50]),
